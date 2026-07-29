@@ -1,7 +1,7 @@
 # Understanding the Factors Behind Student Well-Being and Academic Success
 
 > An exploratory data analysis investigating the relationships between mental health,
-> lifestyle habits, and academic performance across 2,000 university students.
+> lifestyle habits, and academic performance across 10,000 university students.
 
 ---
 
@@ -9,7 +9,7 @@
 
 University students face increasing academic pressure, financial stress, and mental health
 challenges. This project investigates how lifestyle behaviors, psychological well-being,
-and academic factors relate to student performance and dropout risk — using a structured
+and academic factors relate to student performance and dropout risk  using a structured
 exploratory data analysis pipeline built entirely in Python.
 
 This is the first project in a portfolio series. The cleaned and engineered dataset
@@ -114,6 +114,7 @@ student-wellbeing-eda/
 git clone https://github.com/your-username/student-wellbeing-eda.git
 cd student-wellbeing-eda
 ```
+
 **Download the dataset from the link and put it in data folder**
 https://www.kaggle.com/datasets/sharmajicoder/student-mental-health-and-burnout?resource=download&select=student_mental_health_burnout_1M.csv
 
@@ -139,7 +140,7 @@ jupyter notebook notebook.ipynb
 
 In Jupyter: `Kernel → Restart & Run All`
 
-> Note: A random sample of 2,000 rows is drawn from the full 20,000-row dataset
+> Note: A random sample of 10,000 rows is drawn from the full 1,000,000-row dataset
 > using `random_state=42` to ensure reproducibility. Every run produces identical results.
 
 ---
@@ -181,7 +182,7 @@ In Jupyter: `Kernel → Restart & Run All`
 This project is part of an ongoing portfolio series. The next project will apply supervised
 machine learning models — including logistic regression, decision trees, and random forests
 — to predict **dropout risk** and **academic performance** using the cleaned and engineered
-features developed here.The highly expected approach is to collect real data from studemts to make the results more natural, this analysis is more a learning approach then a real research journey to practice different technologies mentioned above.
+features developed here.The highly expected approach is to collect real data from students to make the results more natural, this analysis is more a learning approach then a real research journey to practice different technologies mentioned above.
 
 
 ---
